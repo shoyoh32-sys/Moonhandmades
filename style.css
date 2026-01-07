@@ -1,0 +1,178 @@
+/* styles.css */
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #F5F5DC; /* light beige */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+}
+
+header {
+    background-color: #FFB6C1; /* soft pastel pink */
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3em;
+    color: white;
+    margin: 0;
+    position: relative;
+}
+
+header h1::before {
+    content: "🌙";
+    position: absolute;
+    left: -50px;
+    top: 10px;
+    font-size: 1.5em;
+}
+
+header h1::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 10px;
+    background: linear-gradient(45deg, transparent 30%, #FFB6C1 30%, #FFB6C1 70%, transparent 70%);
+    border-radius: 5px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+#home {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#home p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
+
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 1.5em;
+    color: #FFB6C1;
+    margin: 10px 0;
+}
+
+.product-card .price {
+    font-weight: bold;
+    color: #333;
+    margin: 10px 0;
+}
+
+.product-card p {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.order-btn {
+    display: inline-block;
+    background-color: #FFB6C1;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    transition: background-color 0.3s;
+}
+
+.order-btn:hover {
+    background-color: #FF69B4;
+}
+
+.order-btn::after {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid #FFB6C1;
+}
+
+footer {
+    background-color: #FFB6C1;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+}
+
+.social-link {
+    color: white;
+    font-size: 2em;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: #FF69B4;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+    header h1::before {
+        left: -40px;
+        font-size: 1.2em;
+    }
+    #products {
+        flex-direction: column;
+        align-items: center;
+    }
+    .product-card {
+        width: 90%;
+    }
+}
